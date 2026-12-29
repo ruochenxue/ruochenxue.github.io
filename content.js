@@ -70,7 +70,7 @@ window.profile = {
       "type": "Preprint",
       "authors": "Ruochen Xue",
       "pdf": "https://arxiv.org/abs/2612.41746",
-      "abstract": "We construct metrics on Rn with non-proper Busemann function and 2-positive curvature operator. This gives a significant geometric distinction between positive sectional curvature and 2-positive curvature operator.",
+      "abstract": "We construct metrics on \\mathbb{R}^n with non-proper Busemann function and 2-positive curvature operator. This gives a significant geometric distinction between positive sectional curvature and 2-positive curvature operator.",
       "bibtex": ""
     },
     {
