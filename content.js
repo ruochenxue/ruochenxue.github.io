@@ -64,6 +64,16 @@ window.profile = {
   ],
   "papers": [
     {
+      "id": "paper-1798510158551",
+      "title": "Examples of open manifolds with 2-positive curvature operator and non-proper Busemann functions",
+      "year": "2026",
+      "type": "Preprint",
+      "authors": "Ruochen Xue",
+      "pdf": "https://arxiv.org/abs/2612.41746",
+      "abstract": "We construct metrics on Rn with non-proper Busemann function and 2-positive curvature operator. This gives a significant geometric distinction between positive sectional curvature and 2-positive curvature operator.",
+      "bibtex": ""
+    },
+    {
       "id": "paper-1798232464187",
       "title": "An explicit metric on \\mathbb{R}^3 with positive Ricci curvature and non-proper Busemann functions",
       "year": "2026",
